@@ -1,0 +1,254 @@
+[
+  {
+    "lat": 13.0067,
+    "lng": 80.2565,
+    "speed_kmh": 26.0,
+    "corridor": "Adyar Signal \u2014 Lattice Bridge Rd",
+    "timestamp": "2026-12-20T10:45:10.809929+00:00"
+  },
+  {
+    "lat": 13.00655,
+    "lng": 80.254825,
+    "speed_kmh": 27.2,
+    "corridor": "Adyar Signal \u2014 Lattice Bridge Rd",
+    "timestamp": "2026-12-20T10:45:18.809929+00:00"
+  },
+  {
+    "lat": 13.0064,
+    "lng": 80.25315,
+    "speed_kmh": 28.5,
+    "corridor": "Adyar Signal \u2014 Lattice Bridge Rd",
+    "timestamp": "2026-12-20T10:45:26.809929+00:00"
+  },
+  {
+    "lat": 13.00625,
+    "lng": 80.251475,
+    "speed_kmh": 29.8,
+    "corridor": "Adyar Signal \u2014 Lattice Bridge Rd",
+    "timestamp": "2026-12-20T10:45:34.809929+00:00"
+  },
+  {
+    "lat": 13.0061,
+    "lng": 80.2498,
+    "speed_kmh": 31.0,
+    "corridor": "Sardar Patel Rd \u2014 Gandhi Nagar",
+    "timestamp": "2026-12-20T10:45:42.809929+00:00"
+  },
+  {
+    "lat": 13.00595,
+    "lng": 80.2479,
+    "speed_kmh": 30.5,
+    "corridor": "Sardar Patel Rd \u2014 Gandhi Nagar",
+    "timestamp": "2026-12-20T10:45:50.809929+00:00"
+  },
+  {
+    "lat": 13.0058,
+    "lng": 80.246,
+    "speed_kmh": 30.0,
+    "corridor": "Sardar Patel Rd \u2014 Gandhi Nagar",
+    "timestamp": "2026-12-20T10:45:58.809929+00:00"
+  },
+  {
+    "lat": 13.00565,
+    "lng": 80.2441,
+    "speed_kmh": 29.5,
+    "corridor": "Sardar Patel Rd \u2014 Gandhi Nagar",
+    "timestamp": "2026-12-20T10:46:06.809929+00:00"
+  },
+  {
+    "lat": 13.0055,
+    "lng": 80.2422,
+    "speed_kmh": 29.0,
+    "corridor": "IIT Madras Main Gate Approach",
+    "timestamp": "2026-12-20T10:46:14.809929+00:00"
+  },
+  {
+    "lat": 13.005275,
+    "lng": 80.240675,
+    "speed_kmh": 27.8,
+    "corridor": "IIT Madras Main Gate Approach",
+    "timestamp": "2026-12-20T10:46:22.809929+00:00"
+  },
+  {
+    "lat": 13.00505,
+    "lng": 80.23915,
+    "speed_kmh": 26.5,
+    "corridor": "IIT Madras Main Gate Approach",
+    "timestamp": "2026-12-20T10:46:30.809929+00:00"
+  },
+  {
+    "lat": 13.004825,
+    "lng": 80.237625,
+    "speed_kmh": 25.2,
+    "corridor": "IIT Madras Main Gate Approach",
+    "timestamp": "2026-12-20T10:46:38.809929+00:00"
+  },
+  {
+    "lat": 13.0046,
+    "lng": 80.2361,
+    "speed_kmh": 24.0,
+    "corridor": "Sardar Patel Rd \u2014 CLRI Bus Stop",
+    "timestamp": "2026-12-20T10:46:46.809929+00:00"
+  },
+  {
+    "lat": 13.004275,
+    "lng": 80.2343,
+    "speed_kmh": 26.5,
+    "corridor": "Sardar Patel Rd \u2014 CLRI Bus Stop",
+    "timestamp": "2026-12-20T10:46:54.809929+00:00"
+  },
+  {
+    "lat": 13.00395,
+    "lng": 80.2325,
+    "speed_kmh": 29.0,
+    "corridor": "Sardar Patel Rd \u2014 CLRI Bus Stop",
+    "timestamp": "2026-12-20T10:47:02.809929+00:00"
+  },
+  {
+    "lat": 13.003625,
+    "lng": 80.2307,
+    "speed_kmh": 31.5,
+    "corridor": "Sardar Patel Rd \u2014 CLRI Bus Stop",
+    "timestamp": "2026-12-20T10:47:10.809929+00:00"
+  },
+  {
+    "lat": 13.0033,
+    "lng": 80.2289,
+    "speed_kmh": 34.0,
+    "corridor": "Guindy Park \u2014 Cancer Institute Stretch",
+    "timestamp": "2026-12-20T10:47:18.809929+00:00"
+  },
+  {
+    "lat": 13.00295,
+    "lng": 80.22705,
+    "speed_kmh": 31.0,
+    "corridor": "Guindy Park \u2014 Cancer Institute Stretch",
+    "timestamp": "2026-12-20T10:47:26.809929+00:00"
+  },
+  {
+    "lat": 13.0026,
+    "lng": 80.2252,
+    "speed_kmh": 28.0,
+    "corridor": "Guindy Park \u2014 Cancer Institute Stretch",
+    "timestamp": "2026-12-20T10:47:34.809929+00:00"
+  },
+  {
+    "lat": 13.00225,
+    "lng": 80.22335,
+    "speed_kmh": 25.0,
+    "corridor": "Guindy Park \u2014 Cancer Institute Stretch",
+    "timestamp": "2026-12-20T10:47:42.809929+00:00"
+  },
+  {
+    "lat": 13.0019,
+    "lng": 80.2215,
+    "speed_kmh": 22.0,
+    "corridor": "Guindy Kathipara Approach",
+    "timestamp": "2026-12-20T10:47:50.809929+00:00"
+  },
+  {
+    "lat": 13.001175,
+    "lng": 80.220825,
+    "speed_kmh": 23.2,
+    "corridor": "Guindy Kathipara Approach",
+    "timestamp": "2026-12-20T10:47:58.809929+00:00"
+  },
+  {
+    "lat": 13.00045,
+    "lng": 80.22015,
+    "speed_kmh": 24.5,
+    "corridor": "Guindy Kathipara Approach",
+    "timestamp": "2026-12-20T10:48:06.809929+00:00"
+  },
+  {
+    "lat": 12.999725,
+    "lng": 80.219475,
+    "speed_kmh": 25.8,
+    "corridor": "Guindy Kathipara Approach",
+    "timestamp": "2026-12-20T10:48:14.809929+00:00"
+  },
+  {
+    "lat": 12.999,
+    "lng": 80.2188,
+    "speed_kmh": 27.0,
+    "corridor": "Guindy Industrial Estate",
+    "timestamp": "2026-12-20T10:48:22.809929+00:00"
+  },
+  {
+    "lat": 12.9978,
+    "lng": 80.2205,
+    "speed_kmh": 28.2,
+    "corridor": "Guindy Industrial Estate",
+    "timestamp": "2026-12-20T10:48:30.809929+00:00"
+  },
+  {
+    "lat": 12.9966,
+    "lng": 80.2222,
+    "speed_kmh": 29.5,
+    "corridor": "Guindy Industrial Estate",
+    "timestamp": "2026-12-20T10:48:38.809929+00:00"
+  },
+  {
+    "lat": 12.9954,
+    "lng": 80.2239,
+    "speed_kmh": 30.8,
+    "corridor": "Guindy Industrial Estate",
+    "timestamp": "2026-12-20T10:48:46.809929+00:00"
+  },
+  {
+    "lat": 12.9942,
+    "lng": 80.2256,
+    "speed_kmh": 32.0,
+    "corridor": "Velachery Bypass \u2014 Little Mount",
+    "timestamp": "2026-12-20T10:48:54.809929+00:00"
+  },
+  {
+    "lat": 12.9931,
+    "lng": 80.2283,
+    "speed_kmh": 31.5,
+    "corridor": "Velachery Bypass \u2014 Little Mount",
+    "timestamp": "2026-12-20T10:49:02.809929+00:00"
+  },
+  {
+    "lat": 12.992,
+    "lng": 80.231,
+    "speed_kmh": 31.0,
+    "corridor": "Velachery Bypass \u2014 Little Mount",
+    "timestamp": "2026-12-20T10:49:10.809929+00:00"
+  },
+  {
+    "lat": 12.9909,
+    "lng": 80.2337,
+    "speed_kmh": 30.5,
+    "corridor": "Velachery Bypass \u2014 Little Mount",
+    "timestamp": "2026-12-20T10:49:18.809929+00:00"
+  },
+  {
+    "lat": 12.9898,
+    "lng": 80.2364,
+    "speed_kmh": 30.0,
+    "corridor": "Taramani Link Rd \u2014 IITM Research Park",
+    "timestamp": "2026-12-20T10:49:26.809929+00:00"
+  },
+  {
+    "lat": 12.9889,
+    "lng": 80.2385,
+    "speed_kmh": 28.8,
+    "corridor": "Taramani Link Rd \u2014 IITM Research Park",
+    "timestamp": "2026-12-20T10:49:34.809929+00:00"
+  },
+  {
+    "lat": 12.988,
+    "lng": 80.2406,
+    "speed_kmh": 27.5,
+    "corridor": "Taramani Link Rd \u2014 IITM Research Park",
+    "timestamp": "2026-12-20T10:49:42.809929+00:00"
+  },
+  {
+    "lat": 12.9871,
+    "lng": 80.2427,
+    "speed_kmh": 26.2,
+    "corridor": "Taramani Link Rd \u2014 IITM Research Park",
+    "timestamp": "2026-12-20T10:49:50.809929+00:00"
+  }
+]

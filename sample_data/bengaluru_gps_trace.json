@@ -1,0 +1,142 @@
+[
+  {
+    "lat": 12.9352,
+    "lng": 77.6245,
+    "speed_kmh": 24.0,
+    "corridor": "Koramangala 80ft Rd",
+    "timestamp": "2026-12-20T10:45:10.809929+00:00"
+  },
+  {
+    "lat": 12.93374,
+    "lng": 77.62502,
+    "speed_kmh": 23.4,
+    "corridor": "Koramangala 80ft Rd",
+    "timestamp": "2026-12-20T10:45:19.809929+00:00"
+  },
+  {
+    "lat": 12.93228,
+    "lng": 77.62554,
+    "speed_kmh": 22.8,
+    "corridor": "Koramangala 80ft Rd",
+    "timestamp": "2026-12-20T10:45:28.809929+00:00"
+  },
+  {
+    "lat": 12.93082,
+    "lng": 77.62606,
+    "speed_kmh": 22.2,
+    "corridor": "Koramangala 80ft Rd",
+    "timestamp": "2026-12-20T10:45:37.809929+00:00"
+  },
+  {
+    "lat": 12.92936,
+    "lng": 77.62658,
+    "speed_kmh": 21.6,
+    "corridor": "Koramangala 80ft Rd",
+    "timestamp": "2026-12-20T10:45:46.809929+00:00"
+  },
+  {
+    "lat": 12.9279,
+    "lng": 77.6271,
+    "speed_kmh": 21.0,
+    "corridor": "Sony World Junction",
+    "timestamp": "2026-12-20T10:45:55.809929+00:00"
+  },
+  {
+    "lat": 12.92582,
+    "lng": 77.62644,
+    "speed_kmh": 20.6,
+    "corridor": "Sony World Junction",
+    "timestamp": "2026-12-20T10:46:04.809929+00:00"
+  },
+  {
+    "lat": 12.92374,
+    "lng": 77.62578,
+    "speed_kmh": 20.2,
+    "corridor": "Sony World Junction",
+    "timestamp": "2026-12-20T10:46:13.809929+00:00"
+  },
+  {
+    "lat": 12.92166,
+    "lng": 77.62512,
+    "speed_kmh": 19.8,
+    "corridor": "Sony World Junction",
+    "timestamp": "2026-12-20T10:46:22.809929+00:00"
+  },
+  {
+    "lat": 12.91958,
+    "lng": 77.62446,
+    "speed_kmh": 19.4,
+    "corridor": "Sony World Junction",
+    "timestamp": "2026-12-20T10:46:31.809929+00:00"
+  },
+  {
+    "lat": 12.9175,
+    "lng": 77.6238,
+    "speed_kmh": 19.0,
+    "corridor": "Silk Board Flyover Service Rd",
+    "timestamp": "2026-12-20T10:46:40.809929+00:00"
+  },
+  {
+    "lat": 12.91642,
+    "lng": 77.62796,
+    "speed_kmh": 20.8,
+    "corridor": "Silk Board Flyover Service Rd",
+    "timestamp": "2026-12-20T10:46:49.809929+00:00"
+  },
+  {
+    "lat": 12.91534,
+    "lng": 77.63212,
+    "speed_kmh": 22.6,
+    "corridor": "Silk Board Flyover Service Rd",
+    "timestamp": "2026-12-20T10:46:58.809929+00:00"
+  },
+  {
+    "lat": 12.91426,
+    "lng": 77.63628,
+    "speed_kmh": 24.4,
+    "corridor": "Silk Board Flyover Service Rd",
+    "timestamp": "2026-12-20T10:47:07.809929+00:00"
+  },
+  {
+    "lat": 12.91318,
+    "lng": 77.64044,
+    "speed_kmh": 26.2,
+    "corridor": "Silk Board Flyover Service Rd",
+    "timestamp": "2026-12-20T10:47:16.809929+00:00"
+  },
+  {
+    "lat": 12.9121,
+    "lng": 77.6446,
+    "speed_kmh": 28.0,
+    "corridor": "HSR Layout 27th Main",
+    "timestamp": "2026-12-20T10:47:25.809929+00:00"
+  },
+  {
+    "lat": 12.9113,
+    "lng": 77.64592,
+    "speed_kmh": 28.6,
+    "corridor": "HSR Layout 27th Main",
+    "timestamp": "2026-12-20T10:47:34.809929+00:00"
+  },
+  {
+    "lat": 12.9105,
+    "lng": 77.64724,
+    "speed_kmh": 29.2,
+    "corridor": "HSR Layout 27th Main",
+    "timestamp": "2026-12-20T10:47:43.809929+00:00"
+  },
+  {
+    "lat": 12.9097,
+    "lng": 77.64856,
+    "speed_kmh": 29.8,
+    "corridor": "HSR Layout 27th Main",
+    "timestamp": "2026-12-20T10:47:52.809929+00:00"
+  },
+  {
+    "lat": 12.9089,
+    "lng": 77.64988,
+    "speed_kmh": 30.4,
+    "corridor": "HSR Layout 27th Main",
+    "timestamp": "2026-12-20T10:48:01.809929+00:00"
+  }
+]

@@ -1,0 +1,30 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: sentinel-vru-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - SENTINEL_MAX_VRAM_MB=2560
+      - SENTINEL_CORS_ORIGINS=http://localhost:4173,http://127.0.0.1:4173,http://localhost:5173
+    volumes:
+      - ./sample_data:/app/sample_data
+      - ./backend/models:/app/backend/models
+      - sentinel_db:/app/backend/app/data
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: sentinel-vru-frontend
+    ports:
+      - "4173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  sentinel_db:

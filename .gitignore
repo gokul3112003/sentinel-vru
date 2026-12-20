@@ -1,0 +1,44 @@
+# Python / Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node / Vite Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+*.tsbuildinfo
+
+# Local Runtime Data & Uploads (keep sample_data/ committed except large temp uploads)
+backend/app/data/*.db
+backend/app/data/*.db-wal
+backend/app/data/*.db-shm
+backend/app/data/uploads/
+*.sqlite
+*.sqlite3
+
+# Optional Heavy ML Weights (users export locally via backend/scripts/export_yolov8n_onnx.py)
+backend/models/*.pt
+backend/models/*.onnx
+!backend/models/.gitkeep
+
+# Logs & Environment
+*.log
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
